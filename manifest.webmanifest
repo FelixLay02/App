@@ -9,6 +9,6 @@
   "background_color": "#171b18",
   "theme_color": "#263b2a",
   "icons": [
-    {"src":"assets/panda-master.png","sizes":"any","type":"image/png","purpose":"any maskable"}
+    {"src":"./panda-master.png","sizes":"any","type":"image/png","purpose":"any maskable"}
   ]
 }
