@@ -1,0 +1,14 @@
+{
+  "name": "水滴石穿 – Chinese Vocabulary Trainer",
+  "short_name": "水滴石穿",
+  "description": "Chinesische Vokabeln lernen mit Karteikarten und Spaced Repetition.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171b18",
+  "theme_color": "#263b2a",
+  "icons": [
+    {"src":"assets/panda-master.png","sizes":"any","type":"image/png","purpose":"any maskable"}
+  ]
+}
